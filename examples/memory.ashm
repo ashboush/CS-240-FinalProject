@@ -1,0 +1,6 @@
+# Example 3: Memory
+LOADI R1, 25
+STORE R1, 100
+LOAD R2, 100
+PRINT R2
+HALT

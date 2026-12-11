@@ -1,0 +1,23 @@
+PASS: ADD computes 10 + 5
+PASS: SUB produces zero
+PASS: SUB sets zero flag
+PASS: MUL computes 6 * 4
+PASS: AND computes bitwise AND
+PASS: OR computes bitwise OR
+PASS: XOR computes bitwise XOR
+PASS: STORE changes memory
+PASS: LOAD retrieves memory
+PASS: CMP/JZ takes equal branch
+PASS: JNZ loop reaches zero
+PASS: JMP skips instructions
+42
+PASS: PRINT records output
+PASS: Invalid register rejected
+PASS: Unknown instruction rejected
+PASS: Wrong operand count rejected
+PASS: Undefined label rejected
+PASS: Bad memory address rejected
+PASS: Immediate overflow rejected
+
+Tests passed: 19
+Tests failed: 0

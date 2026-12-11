@@ -1,0 +1,9 @@
+# Example 2: Countdown
+LOADI R1, 5
+LOADI R2, 1
+
+loop:
+PRINT R1
+SUB R1, R1, R2
+JNZ loop
+HALT

@@ -1,0 +1,6 @@
+# Example 1: Addition
+LOADI R1, 10
+LOADI R2, 5
+ADD R3, R1, R2
+PRINT R3
+HALT

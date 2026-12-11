@@ -1,0 +1,10 @@
+# Nontrivial Demo 1: Calculate 5! = 120
+LOADI R1, 5
+LOADI R2, 1
+LOADI R3, 1
+loop:
+MUL R2, R2, R1
+SUB R1, R1, R3
+JNZ loop
+PRINT R2
+HALT
